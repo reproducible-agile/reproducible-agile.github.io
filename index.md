@@ -39,6 +39,16 @@ On this page, you can find details about community-led events and the early year
 - [Reproducible Research Publications](2018) (workshop, 2018)
 - [Reproducible Geosciences Discussion Forum](2017) (workshop, 2017)
 
+## Guidelines
+
+<a href="https://doi.org/10.5281/zenodo.25087603"><img src="{{ site.baseurl }}/public/images/agile-reproducible-paper-guidelines-v3-title-page.png" srcset="{{ site.baseurl }}/public/images/agile-reproducible-paper-guidelines-v3-title-page@2x.png 2x" alt="title page of the AGILE Reproducible Paper Guidelines, December 2026" width="256" style="float: left; padding-right: 1em; border: 0;" /></a>
+
+[**AGILE Reproducible Paper Guidelines**](https://doi.org/10.5281/zenodo.25087603) (December&nbsp;2026, in effect starting with the AGILE conference 2027), published on Zenodo: [https://doi.org/10.5281/zenodo.25087603](https://doi.org/10.5281/zenodo.25087603)
+
+The OSF project with all documentation about the initiative, creation of the guidelines, and previous versions of the guidelines: [https://osf.io/phmce/](https://osf.io/phmce/)
+
+<div style="clear: both;"></div>
+
 ## History
 
 Reproducibility and replicability of research gains more attention each year across many domains, some of which even struggle with a "reproducibility crisis".

@@ -84,6 +84,8 @@ We are lucky to welcome the following experts to join the [initiative members](#
 
 All material is provided openly via an Open Science Framework (OSF) project.
 
+The guidelines are continued as the [AGILE Reproducible Paper Guidelines, December 2026](https://doi.org/10.5281/zenodo.25087603) on Zenodo.
+
 ## Feedback
 
 <img style="float: right;" src="https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2F736x%2Fd4%2F40%2F0c%2Fd4400ce55966848cd5befc8074b2a679--les-simpson-homer-simpson.jpg&f=1" alt="drawing" width="200"/>
