@@ -25,8 +25,9 @@ Find all information about the **ongoing reproducibility reviews** (from 2026 on
 
 On this page, you can find details about historic community-led events and the early years of reproducibility reviews:
 
+- [Reproducibility review](2026) and [workshop](2026-workshop) 2026
 - [Reproducibility review 2025](2025)
-- [Reproducibility review 2024](2024)
+- [Reproducibility review 2024](2024) and [AGILE PhD school 2024](https://begin-standrews.github.io/agilephdschool2024/) 
 - [Reproducibility review 2023](2023)
 - [Reproducibility review 2022](2022)
 - [Replication workshop](2022-replication-workshop) 2022
