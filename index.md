@@ -23,7 +23,7 @@ This independent website remains as a document for the roots of the initiative a
 
 Find all information about the **ongoing reproducibility reviews** (from 2026 onward) on the AGILE website at <https://agile-gi.eu/open-science/reproducibility-review-and-guidelines>.
 
-On this page, you can find details about historic community-led events and the early years of reproducibility reviews:
+On this page, you can find details about community-led events and the early years of reproducibility reviews:
 
 - [Reproducibility review](2026) and [workshop](2026-workshop) 2026
 - [Reproducibility review 2025](2025)
@@ -48,10 +48,10 @@ Until the introduction of reproducibility guidelines and a reproducibility revie
 
 Learn more about the state of reproducibility at AGILE and what can be done about it in the peer-reviewed articles ["Reproducible research and GIScience: an evaluation using _AGILE conference_ papers"](https://doi.org/10.7717/peerj.5072) and [Reproducible Research and GIScience: An Evaluation Using _GIScience Conference_ Papers](https://doi.org/10.4230/LIPICS.GISCIENCE.2021.II.2).
 Read more about past, ongoing, and future activities & strategy in the preprint ["Reproducible Research is like riding a bike"](https://doi.org/10.7287/peerj.preprints.27216v1) presented at the 5th Open Source Geospatial Research and Education Symposium ([OGRS 2018](http://2018.ogrs-community.org/)).
+Understand the impact of a reproducibility review in the key article [_"Improving reproducibility of GIScience publications through novel reproducibility guidelines and revised review procedures"_](https://doi.org/10.5311/josis.2026.32.591).
 
-
-The workshops are organised by [a group of Open Science and Reproducible Research enthusiasts](#team).
-The events introduce interested scientists and developers to the concepts of reproducible research, raise awareness of challenges around computational reproducibility in science within the AGILE community, and give hands-on guidance on how to increase the degree of reproducibility for the participant's own work.
+The workshops were organised by [a group of Open Science and Reproducible Research enthusiasts](#team).
+The events introduced interested scientists and developers to the concepts of reproducible research, raise awareness of challenges around computational reproducibility in science within the AGILE community, and give hands-on guidance on how to increase the degree of reproducibility for the participant's own work.
 
 ## Team
 
@@ -59,7 +59,7 @@ Are you interested in improving reproducibility of research? _Join the team_ and
 
 ### Active team members
 
-- [Daniel Nüst](https://orcid.org/0000-0002-0024-5046) (TU Dresden), <daniel.nuest@tu-dresden.de> (main contact), [@nuest](https://github.com/nuest) <img alt="Early Career Researcher badge" title="Early Career Researcher" src="https://img.shields.io/badge/ECR-FBCA2F" style="display: inline; margin: 0;">
+- [Daniel Nüst](https://orcid.org/0000-0002-0024-5046) (GEOMAR), <dnuest@geomar.de> (main contact), [@nuest](https://github.com/nuest) <img alt="Early Career Researcher badge" title="Early Career Researcher" src="https://img.shields.io/badge/ECR-FBCA2F" style="display: inline; margin: 0;">
 - [Frank Ostermann](https://orcid.org/0000-0002-9317-8291) (ITC), <f.o.ostermann@utwente.nl>, [@foost](https://github.com/foost)
 - [Carlos Granell](https://orcid.org/0000-0003-1004-9695) (Jaume&nbsp;I), [@cgranell](https://github.com/cgranell)
 
@@ -69,4 +69,3 @@ Are you interested in improving reproducibility of research? _Join the team_ and
 - [Valentina Cerutti](https://orcid.org/0000-0002-9612-1581) (ITC) <img alt="Early Career Researcher badge" title="Early Career Researcher" src="https://img.shields.io/badge/ECR-FBCA2F" style="display: inline; margin: 0;">
 - [Barbara Hofer](https://orcid.org/0000-0001-7078-3766) (Z_GIS)
 - [Markus Konkol](https://orcid.org/0000-0001-6651-0976) (52°North), [@MarkusKonk](https://github.com/MarkusKonk) <img alt="Early Career Researcher badge" title="Early Career Researcher" src="https://img.shields.io/badge/ECR-FBCA2F" style="display: inline; margin: 0;">
-

@@ -15,6 +15,7 @@ keywords:
 <!-- https://citation.crosscite.org/ apa en-US -->
 <!-- Don't forget to add the BibTex entry to the file public/reproducible-agile.bib using https://www.doi2bib.org -->
 
+- Granell, C., Ostermann, F. O., Nüst, D., Kedron, P., Koukouraki, E., Matey-Sanz, M., Decoupes, R., Trilles, S., Graser, A., & Niers, T. (2026). **Improving reproducibility of GIScience publications through novel reproducibility guidelines and revised review procedures**. Journal of Spatial Information Science, 32, 67–93. <https://doi.org/10.5311/josis.2026.32.591>
 - Granell, C., Ostermann, F., Nüst, D., Kedron, P., Koukouraki, E., Matey-Sanz, M., Decoupes, R., Trilles, S., Graser, A., & Niers, T. (2025). **Longitudinal assessment of research in GIScience domain shows a positive impact of reproducible research practices**. California Digital Library (CDL). <https://doi.org/10.31223/x5rj3w> (preprint)
 - Nüst, D. (2026). **Code execution in peer review for your favourite conference or journal with CODECHECK**. Zenodo. <https://doi.org/10.5281/ZENODO.20084769> (slides)
 - Nüst, D., Ostermann, F. O., & Granell, C. (2023). **A peer review process for higher reproducibility of publications in GIScience can also work for Earth System Sciences**, EGU General Assembly 2023, Vienna, Austria, 24–28 Apr 2023, EGU23-15384. <https://doi.org/10.5194/egusphere-egu23-15384>. [[slides](https://bit.ly/peer-review-process-ess)]
