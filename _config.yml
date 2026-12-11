@@ -10,7 +10,7 @@ permalink:        /:year/:month/:day/:title/
 # Setup
 title: 'Reproducible Research at AGILE'
 tagline: 'Reproducible Research @ AGILE'
-description: 'Workshop series and reproducibility initiative at the <a href="https://agile-online.org/index.php/conference/" title="conference websites">AGILE International Conference on Geographic Information Science</a>'
+description: 'Workshop series and grassrots reproducibility initiative at the <a href="https://agile-online.org/index.php/conference/" title="conference websites">AGILE International Conference on Geographic Information Science</a>'
 url: https://reproducible-agile.github.io
 baseurl: ""
 
@@ -27,7 +27,7 @@ keywords:
   - one-click reproduce
 
 author:
-  name: 'workshop organization committee'
+  name: 'Reproducible AGILE'
   url: https://reproducible-agile.github.io/
 
 exclude: [README.md, Gemfile, Gemfile.lock, Makefile]
@@ -43,3 +43,4 @@ ribbon:
 
 plugins:
   - jekyll-sitemap
+  - jekyll-redirect-from
