@@ -7,16 +7,19 @@
 ## Site management
 
 The design is based on [Hyde](https://github.com/poole/hyde) by Mark Otto.
-The instructions assume you manage your Ruby installation with [`rvm`](https://rvm.io/).
+The site builds with Ruby 3.3 (tested with 3.3.8 on Ubuntu 26.04), either the system Ruby or one managed with [`rvm`](https://rvm.io/).
 
 ```bash
-# install required software (if you're using a different system, consider deleting Gemfile.lock for a working configuration)
-# rvm install ruby-2.7 --with-openssl-dir=$HOME/.rvm/usr (on Ubuntu 22.04, see https://stackoverflow.com/questions/72179373/cant-install-ruby-via-rvm-error-running-rvm-make-j4-on-ubuntu-22-04)
-# bundle install
+# once: install required software (system Ruby on Ubuntu)
+sudo apt install ruby-dev ruby-bundler build-essential
+# or with rvm: rvm install 3.3 && rvm use 3.3
 
-rvm use ruby-2.7
+# install the gems into a folder outside of the repository
+export BUNDLE_PATH=$HOME/.local/share/bundle/reproducible-agile
+bundle install
 
-bundle exec jekyll serve # build the site
+# build and serve the site at http://127.0.0.1:4000/
+bundle exec jekyll serve
 ```
 
 ### Ribbon

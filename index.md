@@ -23,21 +23,7 @@ This independent website remains as a document for the roots of the initiative a
 
 Find all information about the **ongoing reproducibility reviews** (from 2026 onward) on the AGILE website at <https://agile-gi.eu/open-science/reproducibility-review-and-guidelines>.
 
-On this page, you can find details about community-led events and the early years of reproducibility reviews:
-
-- [Reproducibility review](2026) and [workshop](2026-workshop) 2026
-- [Reproducibility review 2025](2025)
-- [Reproducibility review 2024](2024) and [AGILE PhD school 2024](https://begin-standrews.github.io/agilephdschool2024/) 
-- [Reproducibility review 2023](2023)
-- [Reproducibility review 2022](2022)
-- [Replication workshop](2022-replication-workshop) 2022
-- [AGILE PhD school 2022](2022-phd-school)
-- [Reproducibility review 2021](2021)
-- [Reproducibility review 2020](2020)
-- [Reproducible Publications at AGILE Conferences](initiative) (initiative & meeting, 2018-2019)
-- [Reproducible Research](2019) (workshop, 2019)
-- [Reproducible Research Publications](2018) (workshop, 2018)
-- [Reproducible Geosciences Discussion Forum](2017) (workshop, 2017)
+Details about community-led events and the early years of reproducibility reviews are listed on the [events overview page](/events).
 
 ## Guidelines
 
